@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "FakeFinger · Browser Fingerprint Spoofer",
+    "description": "Extension name"
+  },
+  "extDesc": {
+    "message": "One-click regional browser environment (US/UK/Russia/Japan/China and more): timezone, languages, Intl locale, CJK font hiding, Emoji style, random fingerprint, Cloudflare-compatible.",
+    "description": "Extension description"
+  },
+  "actionTitle": {
+    "message": "FakeFinger · Browser Fingerprint Spoofer",
+    "description": "Toolbar button title"
+  }
+}

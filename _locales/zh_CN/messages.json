@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "FakeFinger · 浏览器指纹伪装",
+    "description": "扩展名称"
+  },
+  "extDesc": {
+    "message": "一键把浏览器伪装成指定地区（美国/英国/俄罗斯/日本/中国等）的本地环境：时区、语言、Intl 区域设置、中文字体隐藏、Emoji 风格，支持随机指纹，兼容 Cloudflare Turnstile。",
+    "description": "扩展描述"
+  },
+  "actionTitle": {
+    "message": "FakeFinger · 浏览器指纹伪装",
+    "description": "工具栏按钮标题"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "default_us": {
+      "claude": 2,
+      "emoji_row": {
+        "name": "Emoji 渲染风格",
+        "raw": "Apple style",
+        "contrib": "+2",
+        "verdict": "medium",
+        "fontSpans": []
+      },
+      "probe": {
+        "screen": {
+          "width": 1366,
+          "height": 820,
+          "availWidth": 1366,
+          "availHeight": 820,
+          "colorDepth": 24
+        },
+        "cores": 16,
+        "glVendor": "Google Inc. (NVIDIA)",
+        "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002689) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glVendorReal": "WebKit",
+        "glBadThis": true,
+        "canvas": {
+          "len": 4034,
+          "sameTwice": true,
+          "hash": 1558714923,
+          "sum": 49278
+        },
+        "screenGetterToString": "function get width() { [native code] }",
+        "glGetParamToString": "function getParameter() { [native code] }",
+        "screenBrandCheck": true,
+        "emojiFonts": {
+          "segoe": false,
+          "apple": true,
+          "noto": false
+        },
+        "tz": "America/New_York",
+        "offset": 300,
+        "lang": [
+          "en-US",
+          "en"
+        ],
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "platform": "MacIntel",
+        "uad": "macOS"
+      }
+    },
+    "popup": {
+      "zh_sub": "浏览器指纹伪装 · 一键切换地区环境",
+      "en_sub": "Browser fingerprint spoofer · one-click regional environment",
+      "random_label_en": "🎲\nRandomize fingerprint",
+      "github": "https://github.com/nailao946/FakeFinger",
+      "profile_after_random": true,
+      "custom_select_persist": true,
+      "errors": []
+    }
+  },
+  "fails": []
+}

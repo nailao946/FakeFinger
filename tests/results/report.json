@@ -1,0 +1,769 @@
+{
+  "started": "2026-12-23T17:58:57",
+  "presets": {
+    "us": {
+      "preset": "us",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "America/New_York",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-us, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-US",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC-5",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "America/New_York",
+      "fp_locale": "en-US",
+      "fp_languages": "en-US",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "300",
+      "probe_offset": 300,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 12:30:00 GMT-0500 (Eastern Standard Time)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-US,en;q=0.9",
+      "fails": [],
+      "elapsed_sec": 11.3
+    },
+    "uk": {
+      "preset": "uk",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Europe/London",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-gb, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-GB",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+0",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Europe/London",
+      "fp_locale": "en-GB",
+      "fp_languages": "en-GB",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "0",
+      "probe_offset": -0.0,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 17:30:00 GMT+0000 (GMT+00:00)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-GB,en;q=0.9",
+      "fails": [],
+      "elapsed_sec": 8.4
+    },
+    "ru": {
+      "preset": "ru",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Europe/Moscow",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "ru-ru, ru, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "ru-RU",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+3",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Europe/Moscow",
+      "fp_locale": "ru-RU",
+      "fp_languages": "ru-RU",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-180",
+      "probe_offset": -180,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 20:30:00 GMT+0300 (Москва, стандартное время)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "ru-RU,ru;q=0.9,en;q=0.8",
+      "fails": [],
+      "elapsed_sec": 8.4
+    },
+    "jp": {
+      "preset": "jp",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Asia/Tokyo",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "ja-jp, ja",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "ja-JP",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+9",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Asia/Tokyo",
+      "fp_locale": "ja-JP",
+      "fp_languages": "ja-JP",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MS UI Gothic, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-540",
+      "probe_offset": -540,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 02:30:00 GMT+0900 (日本標準時)",
+      "probe_canvasFonts": [
+        "MS UI Gothic",
+        "Yu Gothic"
+      ],
+      "accept_language_echo": "ja-JP,ja;q=0.9",
+      "fails": [],
+      "elapsed_sec": 8.4
+    },
+    "cn": {
+      "preset": "cn",
+      "claude_score": 93,
+      "claude_band": "high",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Asia/Shanghai",
+          "contrib": "+30",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "zh-cn, zh",
+          "contrib": "+24",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+20",
+          "fontSpans": [
+            "Microsoft YaHei",
+            "Microsoft YaHei UI",
+            "SimSun",
+            "NSimSun…"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "zh-CN",
+          "contrib": "+10",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+8",
+          "contrib": "+6",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Microsoft style",
+          "contrib": "+3",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "系统时区+30",
+        "浏览器语言+24",
+        "已安装中文字体+20",
+        "Intl 区域设置+10",
+        "时区偏移+6",
+        "Emoji 渲染风格+3"
+      ],
+      "fp_timezone": "Asia/Shanghai",
+      "fp_locale": "zh-CN",
+      "fp_languages": "zh-CN",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MS UI Gothic, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light, SimHei",
+      "fp_v2_timezoneOffset": "-480",
+      "probe_offset": -480,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 01:30:00 GMT+0800 (中国标准时间)",
+      "probe_canvasFonts": [
+        "DengXian",
+        "FangSong",
+        "KaiTi",
+        "MS UI Gothic",
+        "Malgun Gothic",
+        "Microsoft YaHei",
+        "NSimSun",
+        "SimHei",
+        "SimSun",
+        "Yu Gothic"
+      ],
+      "accept_language_echo": "zh-CN,zh;q=0.9",
+      "fails": [],
+      "elapsed_sec": 8.9
+    },
+    "de": {
+      "preset": "de",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Europe/Berlin",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "de-de, de, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "de-DE",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+1",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Europe/Berlin",
+      "fp_locale": "de-DE",
+      "fp_languages": "de-DE",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-60",
+      "probe_offset": -60,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 18:30:00 GMT+0100 (Mitteleuropäische Normalzeit)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "de-DE,de;q=0.9,en;q=0.8",
+      "fails": [],
+      "elapsed_sec": 8.6
+    },
+    "fr": {
+      "preset": "fr",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Europe/Paris",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "fr-fr, fr, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "fr-FR",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+1",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Europe/Paris",
+      "fp_locale": "fr-FR",
+      "fp_languages": "fr-FR",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-60",
+      "probe_offset": -60,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 18:30:00 GMT+0100 (heure normale d’Europe centrale)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "fr-FR,fr;q=0.9,en;q=0.8",
+      "fails": [],
+      "elapsed_sec": 8.3
+    },
+    "ca": {
+      "preset": "ca",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "America/Toronto",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-ca, en, fr-ca",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-CA",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC-5",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "America/Toronto",
+      "fp_locale": "en-CA",
+      "fp_languages": "en-CA",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "300",
+      "probe_offset": 300,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 12:30:00 GMT-0500 (Eastern Standard Time)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-CA,en;q=0.9,fr-CA;q=0.8",
+      "fails": [],
+      "elapsed_sec": 8.8
+    },
+    "au": {
+      "preset": "au",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Australia/Sydney",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-au, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-AU",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+11",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Australia/Sydney",
+      "fp_locale": "en-AU",
+      "fp_languages": "en-AU",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-660",
+      "probe_offset": -660,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 04:30:00 GMT+1100 (Australian Eastern Daylight Time)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-AU,en;q=0.9",
+      "fails": [],
+      "elapsed_sec": 9.4
+    },
+    "sg": {
+      "preset": "sg",
+      "claude_score": 8,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Asia/Singapore",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-sg, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-SG",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+8",
+          "contrib": "+6",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "时区偏移+6",
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Asia/Singapore",
+      "fp_locale": "en-SG",
+      "fp_languages": "en-SG",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-480",
+      "probe_offset": -480,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 01:30:00 GMT+0800 (Singapore Standard Time)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-SG,en;q=0.9",
+      "fails": [],
+      "elapsed_sec": 8.4
+    },
+    "kr": {
+      "preset": "kr",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Asia/Seoul",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "ko-kr, ko",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "ko-KR",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+9",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Asia/Seoul",
+      "fp_locale": "ko-KR",
+      "fp_languages": "ko-KR",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "-540",
+      "probe_offset": -540,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 02:30:00 GMT+0900 (한국 표준시)",
+      "probe_canvasFonts": [
+        "Malgun Gothic"
+      ],
+      "accept_language_echo": "ko-KR,ko;q=0.9",
+      "fails": [],
+      "elapsed_sec": 8.9
+    },
+    "hk": {
+      "preset": "hk",
+      "claude_score": 63,
+      "claude_band": "high",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Asia/Hong_Kong",
+          "contrib": "+18",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "zh-hk, zh-tw, zh, en",
+          "contrib": "+12",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+20",
+          "fontSpans": [
+            "Microsoft YaHei",
+            "Microsoft YaHei UI",
+            "SimSun",
+            "NSimSun…"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "zh-HK",
+          "contrib": "+5",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+8",
+          "contrib": "+6",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "系统时区+18",
+        "浏览器语言+12",
+        "已安装中文字体+20",
+        "Intl 区域设置+5",
+        "时区偏移+6",
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Asia/Hong_Kong",
+      "fp_locale": "zh-HK",
+      "fp_languages": "zh-HK",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MS UI Gothic, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light, SimHei",
+      "fp_v2_timezoneOffset": "-480",
+      "probe_offset": -480,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Fri Jan 16 2026 01:30:00 GMT+0800 (香港標準時間)",
+      "probe_canvasFonts": [
+        "DengXian",
+        "FangSong",
+        "KaiTi",
+        "MS UI Gothic",
+        "Malgun Gothic",
+        "Microsoft YaHei",
+        "NSimSun",
+        "SimHei",
+        "SimSun",
+        "Yu Gothic"
+      ],
+      "accept_language_echo": "zh-HK,zh-TW;q=0.9,zh;q=0.8,en;q=0.7",
+      "fails": [],
+      "elapsed_sec": 9.0
+    }
+  },
+  "extra": {
+    "custom_override": {
+      "preset": "us",
+      "claude_score": 2,
+      "claude_band": "low",
+      "claude_rows": {
+        "系统时区": {
+          "raw": "Europe/London",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "浏览器语言": {
+          "raw": "en-gb, en",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "已安装中文字体": {
+          "raw": "",
+          "contrib": "+0",
+          "fontSpans": [
+            "none detected"
+          ]
+        },
+        "Intl 区域设置": {
+          "raw": "en-GB",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "时区偏移": {
+          "raw": "UTC+0",
+          "contrib": "+0",
+          "fontSpans": []
+        },
+        "Emoji 渲染风格": {
+          "raw": "Apple style",
+          "contrib": "+2",
+          "fontSpans": []
+        }
+      },
+      "claude_chips": [
+        "Emoji 渲染风格+2"
+      ],
+      "fp_timezone": "Europe/London",
+      "fp_locale": "en-GB",
+      "fp_languages": "en-GB",
+      "fp_fonts": "Calibri, Century, Century Gothic, Franklin Gothic, Leelawadee, MS Reference Specialty, MT Extra, Marlett, Microsoft Uighur, Monotype Corsiva, Pristina, Segoe UI Light",
+      "fp_v2_timezoneOffset": "0",
+      "probe_offset": -0.0,
+      "probe_hourCycle": null,
+      "probe_dateToString": "Thu Jan 15 2026 17:30:00 GMT+0000 (GMT+00:00)",
+      "probe_canvasFonts": [],
+      "accept_language_echo": "en-GB,en;q=0.9",
+      "fails": [],
+      "sec_ch_ua_platform": "\"macOS\""
+    },
+    "disabled": {
+      "claude_score": 93,
+      "probe_lang": "zh-CN",
+      "probe_tz": "Asia/Shanghai",
+      "fails": []
+    },
+    "popup": {
+      "presets_count": 12,
+      "initial_title": "美国",
+      "stored_after_click": {
+        "overrides": {},
+        "presetId": "jp"
+      },
+      "fails": []
+    }
+  },
+  "finished": "2026-12-23T18:00:59"
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FakeFinger · 浏览器指纹伪装</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <img src="../icons/icon48.png" class="logo" alt="">
+        <div>
+          <h1>FakeFinger</h1>
+          <p class="sub" data-i18n="subtitle">浏览器指纹伪装 · 一键切换地区环境</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <button id="langBtn" class="lang-btn" type="button" title="中文 / English">EN</button>
+        <label class="switch" id="toggleWrap" title="启用 / 停用">
+          <input type="checkbox" id="enabled">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <section class="status" id="statusCard">
+      <div class="status-main">
+        <span id="statusFlag" class="flag">🇺🇸</span>
+        <span id="statusTitle" class="title">美国</span>
+        <span id="statusLocale" class="chip">en-US</span>
+      </div>
+      <div class="status-sub">
+        <span id="statusTz">America/New_York</span>
+        <span class="sep">·</span>
+        <span id="statusClock">--:--:--</span>
+        <span class="sep">·</span>
+        <span id="statusOffset">UTC-05:00</span>
+      </div>
+      <div class="status-tags" id="statusTags"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <span data-i18n="presetHeading">地区预设</span>
+        <span class="hint" id="presetHint">点选即生效，刷新页面后应用</span>
+      </div>
+      <div class="presets" id="presets"></div>
+      <div class="random-row">
+        <button id="randomize" class="random-btn" type="button" title="在当前地区内随机生成一套全新且互相一致的浏览器指纹">
+          <span class="dice">🎲</span>
+          <span data-i18n="randomBtn">随机指纹</span>
+        </button>
+        <span class="random-meta" id="randomMeta"></span>
+      </div>
+    </section>
+
+    <details class="custom" id="customBox">
+      <summary>
+        <span data-i18n="customSummary">自定义微调</span>
+        <span class="custom-badge" id="customBadge" hidden data-i18n="customBadge">已自定义</span>
+      </summary>
+      <div class="form">
+        <label>
+          <span data-i18n="labelTimezone">系统时区</span>
+          <input id="fTimezone" list="tzList" placeholder="America/New_York" spellcheck="false" autocomplete="off">
+        </label>
+        <datalist id="tzList"></datalist>
+
+        <label>
+          <span data-i18n="labelLocale">Intl 区域设置（locale）</span>
+          <input id="fLocale" placeholder="en-US" spellcheck="false" autocomplete="off">
+        </label>
+
+        <label>
+          <span data-i18n="labelLanguages">浏览器语言（逗号分隔，首个为主语言）</span>
+          <input id="fLanguages" placeholder="en-US, en" spellcheck="false" autocomplete="off">
+        </label>
+
+        <label>
+          <span data-i18n="labelFonts">中文字体</span>
+          <select id="fFonts">
+            <option value="auto" data-i18n="fontsAuto">跟随预设</option>
+            <option value="latin" data-i18n="fontsLatin">全部隐藏（仅保留拉丁字体）</option>
+            <option value="latin+jp" data-i18n="fontsLatinJp">隐藏中韩字体，保留日文字体</option>
+            <option value="latin+kr" data-i18n="fontsLatinKr">隐藏中日字体，保留韩文字体</option>
+            <option value="all" data-i18n="fontsAll">不隐藏（保留全部字体）</option>
+          </select>
+        </label>
+
+        <label>
+          <span data-i18n="labelOs">系统 / Emoji 风格</span>
+          <select id="fOs">
+            <option value="auto" data-i18n="osAuto">跟随预设</option>
+            <option value="windows">Windows · Segoe UI Emoji</option>
+            <option value="macos">macOS · Apple Color Emoji</option>
+            <option value="linux">Linux · Noto Color Emoji</option>
+          </select>
+        </label>
+
+        <p class="note" data-i18n="noteOs">修改「系统 / Emoji 风格」会同时伪装 User-Agent、platform、Client Hints 与 Emoji 字体。外国预设默认使用 Apple 风格（ippure 的 Emoji 项最低 +2），Windows 风格会记为 Microsoft +3。</p>
+
+        <div class="form-actions">
+          <button id="applyCustom" class="primary" data-i18n="applyBtn">应用微调</button>
+          <button id="resetCustom" class="ghost" data-i18n="resetBtn">恢复预设</button>
+        </div>
+        <div class="form-msg" id="formMsg"></div>
+      </div>
+    </details>
+
+    <section class="actions">
+      <button id="refreshTabs" class="wide" data-i18n="refreshBtn">刷新已打开的网页标签，让设置立即生效</button>
+      <div class="links">
+        <a href="#" id="openClaude" data-i18n="linkClaude">Claude 环境检测 ↗</a>
+        <a href="#" id="openFp" data-i18n="linkFp">浏览器指纹检测 ↗</a>
+        <a href="https://github.com/nailao946/FakeFinger" id="openGithub" title="在 GitHub 上给 FakeFinger 点个 Star ⭐" data-i18n="linkGithub">GitHub · 求个 Star ⭐</a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span id="headerNote">Accept-Language: en-US,en;q=0.9</span>
+      <span>v1.1.1</span>
+    </footer>
+  </div>
+  <script src="../src/presets-data.js"></script>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
